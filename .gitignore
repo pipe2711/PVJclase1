@@ -26,6 +26,8 @@ ServerData/
 *.mdb
 *.opendb
 *.VC.db
+.vscode/
+
 
 # MAC
 .DS_Store
